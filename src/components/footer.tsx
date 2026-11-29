@@ -78,7 +78,7 @@ export function Footer() {
 
           <div className="flex justify-center md:justify-end text-base text-white/80">
             <p className="text-center md:text-right md:mr-17">
-              © Made with ❤️ by Tapan. All rights reserved.
+              © {new Date().getFullYear()} Tapan Garasangi
             </p>
           </div>
         </div>
