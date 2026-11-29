@@ -24,128 +24,56 @@ interface Project {
 }
 
 const projects: Project[] = [
-  // {
-  //   title: "SwiftCart",
-  //   description:
-  //     "Built a user-friendly e-commerce platform using React.js and Redux, featuring real-time updates and a streamlined cart system.",
-  //   technologies: [
-  //     "React.js",
-  //     "Redux",
-  //     "MongoDB",
-  //     // "TypeScript",
-  //     // "PostgreSQL",
-  //     // "Stripe",
-  //     // "Tailwind",
-  //   ],
-  //   githubUrl: "https://github.com/Tapan48/SwiftCart",
-  //   liveUrl: "https://swift-cart-eta.vercel.app/",
-  //   imageUrl: "/swiftcart.webp",
-  // },
-
   {
-    title: "Student Loan Default Analysis",
+    title: "Event Ticketing & Booking Platform",
     description:
-      "Python project analyzing education loan data to predict default risk factors. Identifies high-risk borrowers (54% default rate) using loan-to-income ratios, GPA, and cosigner status. Provides recommendations to reduce defaults by 30% through improved lending criteria and monitoring systems.",
+      "REST APIs for event management, ticket reservations, and check-in with JWT auth and role-based permissions. PostgreSQL transactions and row locking prevent overselling: when 20 buyers race for the last ticket, exactly one succeeds. Celery/Redis jobs handle reservation expiry and ticket emails; 214 pytest tests with 90%+ coverage enforced in GitHub Actions CI.",
     technologies: [
       "Python",
-      "Pandas",
-      "NumPy",
-      "Scikit-learn",
-      "Matplotlib",
-      "Seaborn",
-      "Plotly",
-      "Jupyter Notebook",
+      "Django REST Framework",
+      "PostgreSQL",
+      "Celery",
+      "Redis",
+      "Docker Compose",
+      "pytest",
     ],
-    githubUrl: "https://github.com/Tapan48/Student-loan-default-analysis",
-    // liveUrl: "https://social-media-app2-five.vercel.app/",
-    imageUrl: "/student-loan.png",
+    githubUrl: "https://github.com/Tapan48/event_ticket_booking_api",
+    liveUrl: "https://event-ticket-booking.duckdns.org/",
+    imageUrl: "/event-ticketing.png",
   },
   {
-    title: "Whatsapp Chat Analyzer",
+    title: "RAG Document Q&A",
     description:
-      "Built a WhatsApp chat analysis tool processing 15,000+ messages  from 8 users using Python, Matplotlib and Seaborn to uncover communication patterns and user engagement insights.",
-    technologies: ["Python", "Matplotlib", "Seaborn"],
-    githubUrl: "https://github.com/Tapan48/Whatsapp-Chat-Analyzer",
-    liveUrl: "https://whatsapp-chat-analyzer-production.up.railway.app/",
-    imageUrl: "/whatsapp.webp",
+      "Document upload and question-answering APIs with FastAPI and PostgreSQL/pgvector, Celery/Redis background processing, and streamed answers with source citations (15/15 correct in a live evaluation). JWT auth, Argon2 hashing, and per-user ownership checks; streaming timeout and cancellation handling covered by a 183-test pytest suite.",
+    technologies: [
+      "Python",
+      "FastAPI",
+      "PostgreSQL/pgvector",
+      "SQLAlchemy",
+      "Celery",
+      "Redis",
+      "Docker Compose",
+      "pytest",
+    ],
+    githubUrl: "https://github.com/Tapan48/rag-document-qa",
+    liveUrl: "https://tapan-rag.duckdns.org/",
+    imageUrl: "/rag-document-qa.png",
   },
-
-  // {
-  //   title: "Stock Screener",
-  //   description:
-  //     "A stock screening application built with Python and React that uses Zerodha Kite Connect API to fetch historical and live stock data, calculate technical indicators, and generate trading signals.",
-  //   technologies: [
-  //     "FastAPI",
-  //     "React",
-  //     "Zerodha Kite Connect API",
-  //     "Python",
-
-  //     // "TypeScript",
-  //     // "PostgreSQL",
-  //     // "Stripe",
-  //     // "Tailwind",
-  //   ],
-  //   githubUrl: "https://github.com/Tapan48/Stock_Screener",
-  //   // liveUrl: "https://swift-cart-eta.vercel.app/",
-  //   imageUrl: "/stock-screener.png",
-  // },
-
-  // {
-  //   title: "CommunityCove",
-  //   description:
-  //     "Built a social media platform with real-time voting and community features. Users can create/view posts, join communities, and participate in voting.",
-  //   technologies: ["React-Query", "Supabase", "PostgreSQL", "Tailwind CSS"],
-  //   githubUrl: "https://github.com/Tapan48/CommunityCove",
-  //   liveUrl: "https://social-media-app2-five.vercel.app/",
-  //   imageUrl: "/communitycove.webp",
-  // },
-
-  // {
-  //   title: "Portfolio-Website",
-  //   description:
-  //     "Built a personal portfolio website using Next.js and Tailwind CSS, showcasing projects and professional experience.",
-  //   technologies: ["Next.js", "Tailwind CSS"],
-  //   githubUrl: "https://github.com/Tapan48/Portfolio-website",
-  //   liveUrl: "https://tapan-portfolio-smoky.vercel.app/",
-  //   imageUrl: "/portfolio.webp",
-  // },
-
-  /// add pern stack project
-
-  ///////////////////////////////////// need to do below
-
-  // {
-  //   title: "AI Task Manager",
-  //   description:
-  //     "An AI-powered task management system that helps prioritize tasks, set deadlines, and provides smart suggestions for task completion.",
-  //   technologies: [
-  //     "Next.js",
-  //     "OpenAI API",
-  //     "Node.js",
-  //     "PostgreSQL",
-  //     "Tailwind",
-  //   ],
-  //   githubUrl: "https://github.com/yourusername/ai-tasks",
-  //   liveUrl: "https://ai-tasks-demo.com",
-  //   imageUrl: "brain-circuit.svg",
-  // },
-
-  // {
-  //   title: "Real-time Chat Application",
-  //   description:
-  //     "A modern chat application with real-time messaging, file sharing, and user presence. Features end-to-end encryption and message persistence.",
-  //   technologies: [
-  //     "React",
-  //     "Node.js",
-  //     "Socket.IO",
-  //     "MongoDB",
-  //     "Redis",
-  //     "WebRTC",
-  //   ],
-  //   githubUrl: "https://github.com/yourusername/chat-app",
-  //   liveUrl: "https://chat-app-demo.com",
-  //   imageUrl: "messages-square.svg",
-  // },
+  {
+    title: "Automated Stock Screening Platform",
+    description:
+      "Stock screening platform built with FastAPI and React/TypeScript that computes RSI, SMA, Bollinger Bands, and trend signals using linear regression. Integrates Zerodha's Kite Connect API and WebSockets for live market data and indicator recalculation, with portfolio management and backtesting. Automated extraction and cleaning of NSE instrument data into a dataset of 2,700+ equity stocks.",
+    technologies: [
+      "Python",
+      "FastAPI",
+      "WebSockets",
+      "Kite Connect API",
+      "React",
+      "TypeScript",
+    ],
+    githubUrl: "https://github.com/Tapan48/Stock_Screener",
+    imageUrl: "/stock-screener-dashboard.png",
+  },
 ];
 
 const letters = "Projects".split("");
@@ -178,7 +106,7 @@ export function Projects() {
             </span>
           </motion.h2>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-24 md:gap-32 w-full max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-32 w-full max-w-6xl mx-auto">
           {projects.map((project, index) => {
             // Calculate row index
             const rowIndex = Math.floor(index / 3);
@@ -207,11 +135,12 @@ export function Projects() {
               >
                 <Card className="group hover:shadow-lg transition-all duration-300 overflow-hidden border-4 border-white h-full flex flex-col">
                   <CardHeader className="flex-shrink-0 p-6">
-                    <div className="overflow-hidden rounded-lg mb-6 h-48 relative">
+                    <div className="overflow-hidden rounded-lg mb-6 aspect-video relative">
                       <Image
                         src={project.imageUrl}
                         alt={project.title}
                         fill
+                        unoptimized
                         className="object-cover transform group-hover:scale-105 transition-transform duration-300"
                       />
                     </div>
