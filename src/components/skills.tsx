@@ -17,48 +17,36 @@ const skillCategories: SkillCategory[] = [
   {
     title: "Languages",
     skills: [
-      { name: "JavaScript", icon: "javascript.svg" },
-      { name: "TypeScript", icon: "typescript.svg" },
       { name: "Python", icon: "python.svg" },
-      { name: "C++", icon: "cpp.svg" },
+      { name: "SQL", icon: "sql.svg" },
     ],
   },
   {
-    title: "Web Development",
+    title: "Frameworks",
     skills: [
-      { name: "React.js", icon: "react.svg" },
-      { name: "Next.js", icon: "nextjs.svg" },
-      { name: "HTML", icon: "html.svg" },
-
-      { name: "Redux", icon: "redux.svg" },
-
+      { name: "FastAPI", icon: "fastapi.svg" },
+      { name: "Django", icon: "django.svg" },
       { name: "Node.js", icon: "nodejs.svg" },
       { name: "Express.js", icon: "express.svg" },
-
-      { name: "Tailwind CSS", icon: "tailwind.svg" },
-      { name: "Socket.IO", icon: "socketio.svg" },
     ],
   },
   {
     title: "Databases",
     skills: [
-      { name: "MongoDB", icon: "mongodb.svg" },
-      { name: "MySQL", icon: "mysql.svg" },
       { name: "PostgreSQL", icon: "postgresql.svg" },
+      { name: "MongoDB", icon: "mongodb.svg" },
       { name: "Redis", icon: "redis.svg" },
     ],
   },
   {
-    title: "Tools",
+    title: "Tools & Cloud",
     skills: [
-      { name: "Postman", icon: "postman.svg" },
       { name: "Docker", icon: "docker.svg" },
+      { name: "Celery", icon: "celery.svg" },
+      { name: "pytest", icon: "pytest.svg" },
       { name: "Git", icon: "git.svg" },
-      { name: "Power BI", icon: "powerbi.svg" },
-      { name: "Tableau", icon: "tableau.svg" },
-      { name: "Apache Spark", icon: "apache-spark.svg" },
-      { name: "Apache Kafka", icon: "apache-kafka.svg" },
-    
+      { name: "AWS EC2", icon: "aws.svg" },
+      { name: "Postman", icon: "postman.svg" },
     ],
   },
 ];
