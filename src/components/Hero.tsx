@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import { useEffect, useState } from "react";
-const roles = ["Data Engineer", "Data Analyst", "Tapan Garasangi"];
+const roles = ["Python Backend Developer", "Tapan Garasangi"];
 const TYPING_SPEED = 50;
 const DELETING_SPEED = 50;
 const PAUSE_TIME = 1000;
@@ -47,8 +47,8 @@ export function Hero() {
 
   const handleViewResume = () => {
     // Replace this URL with your Google Drive shared link
-  const driveUrl =
-      "https://drive.google.com/file/d/1AnjMZIIi3u0Zp9uwSuiMmiEG_APEMM-v/view?usp=sharing";
+    const driveUrl =
+      "https://drive.google.com/file/d/1zcs9IRR3Sbjm2ZAUeAlDbYuMr5EWS9kF/view?usp=sharing";
     window.open(driveUrl, "_blank");
   };
 
@@ -69,11 +69,11 @@ export function Hero() {
           <h1 className="text-2xl md:text-[28px] lg:text-6xl font-bold text-white h-[40px] md:h-[50px] lg:h-[80px] flex items-center justify-center md:justify-start">
             Hello, I&apos;m
           </h1>
-          <div className="flex items-center justify-center md:justify-start h-[60px] md:h-[80px] lg:h-[120px]">
-            <div className="text-3xl md:text-[36px] lg:text-7xl font-bold bg-gradient-to-r from-purple-400 to-pink-600 text-transparent bg-clip-text whitespace-nowrap">
+          <div className="flex items-center justify-center md:justify-start h-[48px] lg:h-[60px] xl:h-[72px] 2xl:h-[90px]">
+            <div className="text-[26px] md:text-[24px] lg:text-[34px] xl:text-[46px] 2xl:text-6xl leading-tight font-bold bg-gradient-to-r from-purple-400 to-pink-600 text-transparent bg-clip-text whitespace-nowrap">
               {text}
             </div>
-            <div className="w-[4px] md:w-[6px] h-[45px] md:h-[65px] lg:h-[95px] bg-purple-500 ml-1 animate-blink" />
+            <div className="w-[4px] md:w-[5px] xl:w-[6px] h-[30px] lg:h-[40px] xl:h-[54px] 2xl:h-[68px] bg-purple-500 ml-1 animate-blink" />
           </div>
         </div>
 
@@ -98,7 +98,7 @@ export function Hero() {
       </div>
 
       <div className="w-full md:w-1/2 flex justify-center md:justify-end items-center mt-8 md:-mt-32 md:mr-16">
-        <div className="rounded-full border-4 p-2 bg-gray-200 w-[200px] h-[200px] md:w-[400px] md:h-[400px]">
+        <div className="rounded-full border-4 p-2 bg-gray-200 w-[200px] h-[200px] md:w-[260px] md:h-[260px] lg:w-[300px] lg:h-[300px] xl:w-[400px] xl:h-[400px]">
           <Image
             src="/webdev.png"
             alt="Web Development Illustration"
