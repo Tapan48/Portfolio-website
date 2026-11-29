@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export function Footer() {
+  // Set `enabled: true` on a link to show it in the footer again.
   const socialLinks = [
     {
       icon: (
@@ -17,6 +18,7 @@ export function Footer() {
       ),
       href: "https://x.com/GarasangiTapan",
       label: "Twitter",
+      enabled: false,
     },
     {
       icon: (
@@ -24,6 +26,7 @@ export function Footer() {
       ),
       href: "https://www.instagram.com/tapan_1729/",
       label: "Instagram",
+      enabled: false,
     },
     {
       icon: <Image src="/github.svg" alt="GitHub" width={40} height={40} />,
@@ -47,7 +50,9 @@ export function Footer() {
             </h2>
 
             <div className="flex flex-wrap justify-center md:justify-start gap-6 md:gap-11">
-              {socialLinks.map((social) => (
+              {socialLinks
+                .filter((social) => social.enabled !== false)
+                .map((social) => (
                 <Link
                   key={social.label}
                   href={social.href}
