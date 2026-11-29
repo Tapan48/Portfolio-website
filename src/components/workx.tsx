@@ -12,58 +12,63 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { motion } from "framer-motion";
 
 export function WorkX() {
-  const achievements = [
-    { title: "Projects Completed", count: "50+" },
-    { title: "Happy Clients", count: "30+" },
-    { title: "Years Experience", count: "1+" },
-  ];
-
   const workExperience = [
     {
-      role: "Frontend Developer",
-      company: "Alamnack Technologies",
-      period: "May 2023 - August 2023",
+      role: "Software Engineer",
+      company: "PointCross Life Sciences",
+      period: "January 2026 - March 2026",
       description: [
-        "• Developed a **user-friendly platform** for readers to access book content",
+        "• Built an internal **CRUD application using Django**, supporting backend data operations alongside the SDIS visualization layer.",
 
-        "• Created the **frontend** of the app",
+        "• Debugged and enhanced charts, grids, and filtering in the SDIS module using **Ext JS**, **D3.js**, **Plotly**, and Crossfilter.",
 
-        "• Created and configured a virtual server on **AWS EC2** to host a books API for a mobile application.",
+        "• Resolved functional and performance issues in visualization components and optimized client-side filtering and rendering workflows.",
       ],
-
-      skills: ["React", "TypeScript", "Next.js", "TailwindCSS"],
+      skills: ["Django", "Python", "Ext JS", "D3.js", "Plotly"],
     },
+    {
+      role: "Data Analyst",
+      company: "InLighnX Global Pvt. Ltd",
+      period: "September 2025 - November 2025",
+      description: [
+        "• Developed WhatsApp Chat Analytics using **Python** and TextBlob to process **15,000+ messages from 8 users**, covering sentiment, emoji use, response times, and behavioral profiling.",
 
+        "• Built a **Streamlit dashboard with 10+ analytical features**, including word clouds, heatmaps, and time-series charts using Plotly and Matplotlib.",
+      ],
+      skills: ["Python", "Streamlit", "Plotly", "Matplotlib"],
+    },
+    {
+      role: "Backend Developer",
+      company: "DiligenceAI",
+      period: "November 2024 - January 2025",
+      description: [
+        "• Built **3 Next.js API endpoints** to create, retrieve, and synchronize LinkedIn profile and connection data using **PostgreSQL and Drizzle ORM**.",
+
+        "• Integrated LinkedIn account connection and **2 Unipile webhooks** to process synchronization events and update PostgreSQL records; implemented authentication and protected API routes.",
+
+        "• Optimized PostgreSQL queries and configured **connection pooling** to reuse database connections and reduce repeated connection overhead.",
+      ],
+      skills: ["Next.js", "PostgreSQL", "Drizzle ORM", "Webhooks", "Unipile API"],
+    },
     {
       role: "Backend Developer",
       company: "Techjet.ai",
       period: "January 2024 - June 2024",
       description: [
-        "• Designed and implemented **5+ RESTful APIs** for the Digi Seva project, integrating with **MongoDB** database handling daily transactions.",
+        "• Built a **Node.js/Express.js service-request API**, validating JSON inputs, storing requests in **MongoDB**, and returning created records with IDs and HTTP statuses.",
 
-        "• Utilized **Express.js** to implement RESTful routing and middleware optimization, enhancing API latency and achieving test coverage for secure and scalable data transactions.",
+        "• Corrected request/database-handling logic and strengthened validation; checked affected endpoints using varied inputs and expected responses.",
       ],
-      skills: ["Express", "Node.js", "MongoDB"],
+      skills: ["Node.js", "Express.js", "MongoDB"],
     },
     {
-      role: "Database Developer",
-      company: "DiligenceAI",
-      period: "November 2024 - January 2025",
+      role: "Frontend Developer",
+      company: "Alamnack Technologies",
+      period: "May 2023 - August 2023",
       description: [
-        "• Designed **PostgreSQL** database model with **Drizzle ORM** for efficient LinkedIn connection management.",
-
-        "• Built **3 key API endpoints** and **2 webhooks**, implementing query optimization and connection pooling for improved data synchronization.",
-
-        "• Implemented **LinkedIn profile synchronization** using **Unipile API** with secure user authentication.",
+        "• Configured an **AWS EC2** instance and deployed a books API for integration with a mobile application.",
       ],
-      skills: [
-        "NextJS",
-        "PostgreSQL",
-        "Drizzle ORM",
-        "Tailwind CSS",
-        "Unipile API",
-        "Shadcn components",
-      ],
+      skills: ["AWS EC2"],
     },
   ];
 
@@ -118,31 +123,31 @@ export function WorkX() {
                   <CardTitle>About Me</CardTitle>
                 </CardHeader>
                 <CardContent className="text-black leading-relaxed">
-                  I am a Data Engineer with expertise in big data processing and
-                  visualization, specializing in{" "}
-                  <span className="font-bold text-purple-500">Python</span> and{" "}
-                  <span className="font-bold text-purple-500">SQL</span> stacks.
-                  My passion lies in creating insightful dashboards and
-                  uncovering meaningful patterns using{" "}
-                  <span className="font-bold text-purple-500">Power BI</span>{" "}
-                  and <span className="font-bold text-purple-500">Tableau</span>
-                  . With a strong foundation in{" "}
+                  I am a{" "}
                   <span className="font-bold text-purple-500">
-                    Apache Spark
-                  </span>
-                  , <span className="font-bold text-purple-500">Kafka</span>,
-                  and <span className="font-bold text-purple-500">AWS</span>, I
-                  build scalable data solutions and ETL pipelines. While my
-                  focus is on data analysis, I&apos;m also proficient in{" "}
-                  <span className="font-bold text-purple-500">PostgreSQL</span>,{" "}
-                  <span className="font-bold text-purple-500">MongoDB</span>,
-                  and <span className="font-bold text-purple-500">Docker</span>,
-                  allowing me to understand and work across the entire data
-                  stack. As a Data Science and AI graduate from IIIT Dharwad
-                  with full-stack development experience, I bring technical
-                  implementation skills and data-driven insights to solve
-                  complex business problems, enhancing the functionality and
-                  impact of the analytical solutions I build.
+                    Python backend developer
+                  </span>{" "}
+                  with professional experience building{" "}
+                  <span className="font-bold text-purple-500">REST APIs</span>,
+                  integrating{" "}
+                  <span className="font-bold text-purple-500">PostgreSQL</span>{" "}
+                  and <span className="font-bold text-purple-500">MongoDB</span>
+                  , and connecting external services through webhooks. In my own
+                  projects I&apos;ve built{" "}
+                  <span className="font-bold text-purple-500">Django</span> and{" "}
+                  <span className="font-bold text-purple-500">FastAPI</span>{" "}
+                  services covering JWT authentication, concurrency-safe ticket
+                  reservations with row locking, background processing with{" "}
+                  <span className="font-bold text-purple-500">Celery</span> and{" "}
+                  <span className="font-bold text-purple-500">Redis</span>, and
+                  streamed document question answering, each shipped with{" "}
+                  <span className="font-bold text-purple-500">pytest</span>{" "}
+                  suites and{" "}
+                  <span className="font-bold text-purple-500">
+                    Docker Compose
+                  </span>{" "}
+                  deployments. I hold a B.Tech in Data Science and Artificial
+                  Intelligence from IIIT Dharwad.
                 </CardContent>
               </Card>
             </motion.div>
