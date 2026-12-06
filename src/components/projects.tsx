@@ -72,6 +72,7 @@ const projects: Project[] = [
       "TypeScript",
     ],
     githubUrl: "https://github.com/Tapan48/Stock_Screener",
+    liveUrl: "https://stock-screener-tapan.duckdns.org/",
     imageUrl: "/stock-screener-dashboard.png",
   },
 ];
