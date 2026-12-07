@@ -27,7 +27,7 @@ export function WorkX() {
       skills: ["Django", "Python", "Ext JS", "D3.js", "Plotly"],
     },
     {
-      role: "Data Analyst",
+      role: "Data Analyst Intern",
       company: "InLighnX Global Pvt. Ltd",
       period: "September 2025 - November 2025",
       description: [
@@ -38,7 +38,7 @@ export function WorkX() {
       skills: ["Python", "Streamlit", "Plotly", "Matplotlib"],
     },
     {
-      role: "Backend Developer",
+      role: "Backend Developer (Contract)",
       company: "DiligenceAI",
       period: "November 2024 - January 2025",
       description: [
@@ -51,7 +51,7 @@ export function WorkX() {
       skills: ["Next.js", "PostgreSQL", "Drizzle ORM", "Webhooks", "Unipile API"],
     },
     {
-      role: "Backend Developer",
+      role: "Backend Developer Intern",
       company: "Techjet.ai",
       period: "January 2024 - June 2024",
       description: [
@@ -62,7 +62,7 @@ export function WorkX() {
       skills: ["Node.js", "Express.js", "MongoDB"],
     },
     {
-      role: "Frontend Developer",
+      role: "Frontend Developer Intern",
       company: "Alamnack Technologies",
       period: "May 2023 - August 2023",
       description: [

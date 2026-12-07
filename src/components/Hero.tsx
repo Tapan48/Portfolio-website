@@ -48,7 +48,7 @@ export function Hero() {
   const handleViewResume = () => {
     // Replace this URL with your Google Drive shared link
     const driveUrl =
-      "https://drive.google.com/file/d/1zcs9IRR3Sbjm2ZAUeAlDbYuMr5EWS9kF/view?usp=sharing";
+      "https://drive.google.com/file/d/1UR3IxscEizCkeMuTarEjDB9R6V12fIoI/view?usp=sharing";
     window.open(driveUrl, "_blank");
   };
 
