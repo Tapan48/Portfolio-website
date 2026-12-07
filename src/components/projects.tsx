@@ -60,6 +60,23 @@ const projects: Project[] = [
     imageUrl: "/rag-document-qa.png",
   },
   {
+    title: "AI Resume Parser & Job Matcher",
+    description:
+      "FastAPI app that turns PDF resumes into structured data using LLM structured outputs (OpenAI or Claude, switchable) and scores them against job descriptions. Every matching claim is backed by a quote the server verifies, and the 0–100 score is computed in code, not by the model. Invite-only accounts with JWT auth; 261 pytest tests at 98% coverage against real PostgreSQL in GitHub Actions CI.",
+    technologies: [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "OpenAI / Claude",
+      "Docker",
+      "pytest",
+    ],
+    githubUrl: "https://github.com/Tapan48/ai-resume-parser",
+    liveUrl: "https://ai-resume-parser-ivory.vercel.app/",
+    imageUrl: "/ai-resume-parser.png",
+  },
+  {
     title: "Automated Stock Screening Platform",
     description:
       "Stock screening platform built with FastAPI and React/TypeScript that computes RSI, SMA, Bollinger Bands, and trend signals using linear regression. Integrates Zerodha's Kite Connect API and WebSockets for live market data and indicator recalculation, with portfolio management and backtesting. Automated extraction and cleaning of NSE instrument data into a dataset of 2,700+ equity stocks.",
